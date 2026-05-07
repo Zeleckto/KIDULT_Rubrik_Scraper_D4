@@ -1,4 +1,4 @@
-# 🧸 Kidult Rubric Scorer
+# Kidult Rubric Scorer
 
 **A data-driven, bias-free rubric for scoring any toy or collectible product on adult (kidult) market fit.**
 
